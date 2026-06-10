@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"C:\\\\laragon\\\\www\\\\SI-Rekap-KlinikAuliaMedika\")",
+      "Bash(dir)",
+      "Bash(dir \"c:\\\\laragon\\\\www\\\\SI-Rekap-KlinikAuliaMedika\")",
+      "Bash(php artisan *)"
+    ]
+  }
+}
